@@ -27,7 +27,7 @@ CREATE TABLE clients (
   client_type ENUM('Фізична особа', 'Юридична особа') NOT NULL DEFAULT 'Фізична особа',
   name        VARCHAR(150) NOT NULL,
   phone       VARCHAR(20)  NOT NULL UNIQUE,
-  email       VARCHAR(100) NULL,
+  email       VARCHAR(100) NULL,	
   address     VARCHAR(255) NOT NULL,
   note        TEXT         NULL
 ) ENGINE = InnoDB;
